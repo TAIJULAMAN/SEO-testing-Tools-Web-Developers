@@ -76,6 +76,7 @@ Thanks for making this project awesome 😍 — feel free to ⭐ and contribute 
 ## 📘 Schema Generators
 - [MicroData Schema Guide](https://schema.org/docs/gs.html)
 - [JSON-LD Schema Generator](https://hallanalysis.com/json-ld-generator/)
+- [Akii Schema Markup skill for Claude Code](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup)
 
 ---
 
